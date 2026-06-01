@@ -1,0 +1,10 @@
+[project]
+name = "pr-size-guard"
+version = "0.1.0"
+description = "根据 PR 规模输出可自动打标的风险等级。"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+pr-size-guard = "pr_size_guard.cli:main"

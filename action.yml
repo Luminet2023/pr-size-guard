@@ -1,0 +1,12 @@
+name: "pr-size-guard"
+description: "根据 PR 规模输出可自动打标的风险等级。"
+inputs:
+  args:
+    description: "CLI 参数"
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/src/pr_size_guard/cli.py" ${{ inputs.args }}
